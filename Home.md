@@ -9,3 +9,9 @@ The goals with Diaspora project
 2. Create an interesting VR experience.
 3. Create a fun and engaging action role playing game.
 4. Come up with a better name.
+
+#Getting Started#
+
+Clone the Repo.
+
+Currently there are no demo scenes because they all used paid art assets, 
