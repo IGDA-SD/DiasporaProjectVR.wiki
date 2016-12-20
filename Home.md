@@ -11,7 +11,10 @@ The goals with Diaspora project
 4. Come up with a better name.
 
 #Getting Started#
+Currently there are no demo scenes because they all used paid art assets, but some demo scenes will be added soon.
 
-Clone the Repo.
-
-Currently there are no demo scenes because they all used paid art assets, 
+1. Clone the Repo.
+2. Start a new scene and add in some terrain.
+3. Drop in the player prefab from the prefabs folder.
+4. ???
+5. profit
